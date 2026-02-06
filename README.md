@@ -1,0 +1,2 @@
+# AI-CONTENT-CREATION
+assignment for AI CONTENT CREATOR
